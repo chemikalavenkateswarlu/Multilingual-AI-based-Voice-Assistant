@@ -3,3 +3,4 @@ multilingual
 llmapp
 genai_AI_Project.egg-info
 multilingual_assistant.egg-info
+.env
